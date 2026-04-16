@@ -60,7 +60,7 @@ with pyrtl.conditional_assignment:
     with funct == 0b100101:   #or
         result |= or_
     with funct == 0b100110:   #xor
-        result |= xor_
+        result |= xor
     with funct == 0b000000:   #sll
         result |= sll
     with funct == 0b000010:   # rl
