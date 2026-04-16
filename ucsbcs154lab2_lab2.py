@@ -3,7 +3,7 @@ import pyrtl
 
 ### DECLARE WIRE VECTORS, INPUT, MEMBLOCK ###
 instr = pyrtl.Input(bitwidth=32, name='instr')
-alu_out = pyrtl.Output(bitwidth=32, name='alu_out')
+alu_out = pyrtl.WireVector(bitwidth=32, name='alu_out')
 
 rs = pyrtl.WireVector(bitwidth=5, name='rs')
 rt = pyrtl.WireVector(bitwidth=5, name='rt')
