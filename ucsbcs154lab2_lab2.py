@@ -39,7 +39,7 @@ and_ = data0 & data1
 or_ = data0 | data1
 xor = data0 ^ data1
 
-sll = data1 << sh
+sll = pyrtl.shift_left_logical(data1, sh)
 srl = pyrtl.shift_right_logical(data1, sh)
 sra = pyrtl.shift_right_arithmetic(data1, sh)
 
